@@ -305,7 +305,7 @@ export default function App() {
   const canRedo     = cursorRef.current < historyRef.current.length - 1;
 
   return (
-    <div style={{ position:'relative', width:'100vw', height:'100vh', overflow:'hidden', background:'var(--bg-base)' }}>
+    <div style={{ position:'relative', width:'100vw', height:'100vh', overflow:'hidden', background:'var(--bg-base)', select: 'none'}}>
 
       {/* ── Glow orbs ── */}
       <div className="orb orb-1" />
