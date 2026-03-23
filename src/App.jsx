@@ -229,9 +229,9 @@ function TexturePanel({ finish, setFinish }) {
    App
 ──────────────────────────────────────────────── */
 export default function App() {
-  const [color,      setColor]      = useState('#7B5CFF');
-  const [scale,      setScale]      = useState(1.0);
-  const [hexInput,   setHexInput]   = useState('#7B5CFF');
+  const [color,      setColor]      = useState('#ff6800');
+  const [scale,      setScale]      = useState(0.5);
+  const [hexInput,   setHexInput]   = useState('#ff6800');
   const [activeTool, setActiveTool] = useState('move');
   const [finish,     setFinish]     = useState('matte');
   const [autoSpeed,  setAutoSpeed]  = useState(0.55);
@@ -240,7 +240,7 @@ export default function App() {
   const [indicator,  setIndicator]  = useState({ left: 8, width: 90 });
 
   // ── History ──────────────────────────────────
-  const historyRef = useRef([{ color: '#7B5CFF', scale: 1.0 }]);
+  const historyRef = useRef([{ color: '#ff6800', scale: 1.0 }]);
   const cursorRef  = useRef(0);
 
   const push = useCallback((c, s) => {
@@ -348,7 +348,7 @@ export default function App() {
         <Environment preset="studio" />
 
         <EffectComposer>
-          <Bloom luminanceThreshold={0.75} luminanceSmoothing={0.85} intensity={0.5} />
+          <Bloom luminanceThreshold={0.85} luminanceSmoothing={0.85} intensity={0.05} />
         </EffectComposer>
       </Canvas>
 
